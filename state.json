@@ -1,7 +1,7 @@
 {
   "B0EXAMPLE1": {
-    "consecutive_failures": 94,
-    "last_checked": "2026-12-27T18:42:42+00:00",
+    "consecutive_failures": 95,
+    "last_checked": "2026-12-28T23:39:41+00:00",
     "last_detail": "Amazon returned a captcha / robot check page",
     "url": "https://www.amazon.com/dp/B0EXAMPLE1"
   }
